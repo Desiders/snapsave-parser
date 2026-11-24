@@ -8,6 +8,8 @@ readme = "README.md"
 keywords = ["instagram", "facebook", "downloader", "media", "snapsave"]
 categories = ["multimedia", "web-programming"]
 
+[workspace]
+
 [features]
 default = ["rustls-tls"]
 # Pure-Rust TLS (no OpenSSL); the default so static musl builds work out of the box.
